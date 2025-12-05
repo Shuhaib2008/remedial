@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Modern Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Tailwind Config for Modern Touches -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-in-out',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-gradient-to-br from-gray-900 via-blue-900 to-purple-900 text-white font-sans min-h-screen">
+    <!-- Header -->
+    <header class="relative overflow-hidden py-16">
+        <div class="absolute inset-0 bg-black bg-opacity-50 backdrop-blur-sm"></div>
+        <div class="relative container mx-auto px-4 text-center animate-fade-in">
+
+            <!-- Added Profile Image -->
+            <img src="The Coolest Cat in Town! 😎🐱✨.jpg" alt="Profile Image" class="w-40 h-40 mx-auto rounded-full border-4 border-cyan-400 shadow-xl mb-6" />
+
+            <h1 class="text-6xl font-extrabold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">shuhaib</h1>
+            <p class="text-2xl mt-4 text-gray-300">perogrammer & UI/UX Designer</p>
+            <div class="mt-8">
+                <a href="#about" class="inline-block bg-gradient-to-r from-cyan-500 to-purple-500 px-8 py-3 rounded-full text-lg font-semibold hover:scale-105 transition-transform duration-300">Explore My Work</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-black bg-opacity-20 backdrop-blur-md">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-cyan-400">About Me</h2>
+            <div class="max-w-3xl mx-auto text-center">
+                <p class="text-xl text-gray-300 leading-relaxed">
+                    Passionate about crafting cutting-edge digital experiences. With expertise in modern web technologies like React, Tailwind CSS, and Node.js, I bring ideas to life through clean, efficient code and stunning designs.
+                </p>
+                <div class="mt-8 flex justify-center space-x-6">
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-cyan-400">50+</div>
+                        <p class="text-gray-400">Projects Completed</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-purple-400">5+</div>
+                        <p class="text-gray-400">Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-purple-400">Featured Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white bg-opacity-10 backdrop-blur-lg p-8 rounded-2xl shadow-2xl hover:scale-105 transition-all duration-300 border border-gray-700">
+                    <h3 class="text-2xl font-semibold mb-4 text-cyan-300">Onmenu</h3>
+                    <p class="text-gray-300 mb-6">
+                        a web-based application that makes it easy for sellers to sell online</p>
+                    <a href="#" class="inline-block bg-gradient-to-r from-cyan-500 to-purple-500 px-6 py-2 rounded-full text-sm font-semibold hover:shadow-lg transition-shadow">View Live Demo</a>
+                </div>
+                <div class="bg-white bg-opacity-10 backdrop-blur-lg p-8 rounded-2xl shadow-2xl hover:scale-105 transition-all duration-300 border border-gray-700">
+                    <h3 class="text-2xl font-semibold mb-4 text-purple-300">Portfolio Dashboard</h3>
+                    <p class="text-gray-300 mb-6">Interactive dashboard for freelancers, built with React and Tailwind for seamless UX.</p>
+                    <a href="#" class="inline-block bg-gradient-to-r from-cyan-500 to-purple-500 px-6 py-2 rounded-full text-sm font-semibold hover:shadow-lg transition-shadow">View Live Demo</a>
+                </div>
+                <div class="bg-white bg-opacity-10 backdrop-blur-lg p-8 rounded-2xl shadow-2xl hover:scale-105 transition-all duration-300 border border-gray-700">
+                    <h3 class="text-2xl font-semibold mb-4 text-cyan-300">AI-Powered Blog</h3>
+                    <p class="text-gray-300 mb-6">I am passionate about creating innovative and creative digital experiences. With expertise in modern web technologies such as HTML, Tailwind CSS, and JavaScript, I bring ideas to life through clean, efficient code and stunning designs.</p>
+                    <a href="#" class="inline-block bg-gradient-to-r from-cyan-500 to-purple-500 px-6 py-2 rounded-full text-sm font-semibold hover:shadow-lg transition-shadow">View Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-20 bg-black bg-opacity-20 backdrop-blur-md">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-cyan-400">Get In Touch</h2>
+            <div class="max-w-lg mx-auto">
+                <form class="bg-white bg-opacity-10 backdrop-blur-lg p-8 rounded-2xl shadow-2xl border border-gray-700">
+                    <div class="mb-6">
+                        <label class="block text-gray-300 mb-2 text-lg" for="name">Name</label>
+                        <input class="w-full px-4 py-3 bg-gray-800 bg-opacity-50 border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-400 text-white" type="text" id="name" name="name" placeholder="Your Name">
+                    </div>
+                    <div class="mb-6">
+                        <label class="block text-gray-300 mb-2 text-lg" for="email">Email</label>
+                        <input class="w-full px-4 py-3 bg-gray-800 bg-opacity-50 border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-400 text-white" type="email" id="email" name="email" placeholder="your@email.com">
+                    </div>
+                    <div class="mb-6">
+                        <label class="block text-gray-300 mb-2 text-lg" for="message">Message</label>
+                        <textarea class="w-full px-4 py-3 bg-gray-800 bg-opacity-50 border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-400 text-white resize-none" id="message" name="message" rows="5" placeholder="Your message..."></textarea>
+                    </div>
+                    <button class="w-full bg-gradient-to-r from-cyan-500 to-purple-500 py-3 rounded-lg text-lg font-semibold hover:shadow-lg transition-shadow" type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black bg-opacity-50 backdrop-blur-sm py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-400">&copy; 2025 shuhaib. Crafted with passion using Html and Tailwind CSS.</p>
+            <div class="mt-4 flex justify-center space-x-6">
+                <a href="#" class="text-cyan-400 hover:text-purple-400 transition-colors">LinkedIn</a>
+                <a href="#" class="text-cyan-400 hover:text-purple-400 transition-colors">GitHub</a>
+                <a href="#" class="text-cyan-400 hover:text-purple-400 transition-colors">Instagram</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
